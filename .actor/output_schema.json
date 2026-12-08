@@ -1,0 +1,13 @@
+{
+  "actorOutputSchemaVersion": 1,
+  "title": "SaaS Public Pricing & Changelog Output",
+  "description": "Clean, non-PII SaaS pricing tiers and product changelog updates.",
+  "properties": {
+    "items": {
+      "type": "string",
+      "title": "Extracted SaaS Records",
+      "description": "Dataset items containing normalized pricing tiers and changelog entries.",
+      "template": "{{links.apiDefaultDatasetUrl}}/items"
+    }
+  }
+}

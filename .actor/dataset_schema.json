@@ -1,0 +1,39 @@
+{
+  "actorSpecification": 1,
+  "fields": {
+    "$schema": "http://json-schema.org/draft-07/schema#",
+    "type": "object",
+    "properties": {
+      "recordType": { "type": "string", "title": "Record Type (pricing | changelog)" },
+      "vendorHost": { "type": "string", "title": "Vendor Host" },
+      "sourceUrl": { "type": "string", "title": "Source URL" },
+      "title": { "type": "string", "title": "Tier or Update Title" },
+      "priceMention": { "type": ["string", "null"], "title": "Detected Price" },
+      "billingCycle": { "type": ["string", "null"], "title": "Billing Cycle" },
+      "publishedAt": { "type": ["string", "null"], "title": "Published Date (ISO)" },
+      "summary": { "type": "string", "title": "Clean Summary" },
+      "itemUrl": { "type": "string", "title": "Item Link" },
+      "fetchedAt": { "type": "string", "title": "Fetched Timestamp (ISO)" }
+    }
+  },
+  "views": {
+    "overview": {
+      "title": "SaaS Intelligence Overview",
+      "transformation": {
+        "fields": ["recordType", "vendorHost", "title", "priceMention", "billingCycle", "publishedAt", "itemUrl"]
+      },
+      "display": {
+        "component": "table",
+        "properties": {
+          "recordType": { "label": "Type", "format": "text" },
+          "vendorHost": { "label": "Vendor", "format": "text" },
+          "title": { "label": "Tier / Update", "format": "text" },
+          "priceMention": { "label": "Price", "format": "text" },
+          "billingCycle": { "label": "Cycle", "format": "text" },
+          "publishedAt": { "label": "Published", "format": "text" },
+          "itemUrl": { "label": "Link", "format": "link" }
+        }
+      }
+    }
+  }
+}

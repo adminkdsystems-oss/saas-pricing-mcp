@@ -1,0 +1,38 @@
+{
+  "name": "saas-pricing-mcp",
+  "version": "0.1.0",
+  "type": "module",
+  "license": "MIT",
+  "author": "KD Systems (adminkdsystems-oss)",
+  "homepage": "https://github.com/adminkdsystems-oss/saas-pricing-mcp#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/adminkdsystems-oss/saas-pricing-mcp.git"
+  },
+  "bugs": {
+    "url": "https://github.com/adminkdsystems-oss/saas-pricing-mcp/issues"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "keywords": [
+    "apify",
+    "apify-actor",
+    "mcp",
+    "model-context-protocol",
+    "saas-pricing",
+    "competitive-intelligence",
+    "changelog-tracker",
+    "product-updates",
+    "b2b-saas",
+    "ai-agents"
+  ],
+  "description": "SaaS Public Pricing & Changelog Tracker (MCP-ready, Green-Zone public data).",
+  "scripts": {
+    "start": "node src/main.js",
+    "test": "node test/smoke.test.mjs"
+  },
+  "dependencies": {
+    "apify": "^3.2.0"
+  }
+}

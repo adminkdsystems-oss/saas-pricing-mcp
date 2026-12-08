@@ -1,0 +1,46 @@
+{
+  "title": "SaaS Public Pricing & Changelog Tracker Input",
+  "description": "Track public software pricing pages and public changelog/release feeds (RSS, Atom, or HTML) across multiple SaaS competitors in a single run.",
+  "type": "object",
+  "schemaVersion": 1,
+  "properties": {
+    "pricingUrls": {
+      "title": "Public Pricing Page URLs",
+      "type": "array",
+      "nullable": true,
+      "description": "List of public SaaS pricing page URLs to extract pricing tiers from.",
+      "editor": "stringList",
+      "default": [
+        "https://github.com/pricing",
+        "https://linear.app/pricing"
+      ],
+      "prefill": [
+        "https://github.com/pricing",
+        "https://linear.app/pricing"
+      ]
+    },
+    "changelogUrls": {
+      "title": "Public Changelog / Release Feed URLs",
+      "type": "array",
+      "nullable": true,
+      "description": "List of public RSS, Atom, or HTML changelog URLs to extract recent product updates from.",
+      "editor": "stringList",
+      "default": [
+        "https://github.blog/changelog/feed/"
+      ],
+      "prefill": [
+        "https://github.blog/changelog/feed/"
+      ]
+    },
+    "maxItems": {
+      "title": "Max Items",
+      "type": "integer",
+      "description": "Maximum number of pricing/changelog records to return (1-500). Note: Free-plan trial runs on Apify return up to 25 items per run; paid plans unlock up to 500 items per run.",
+      "editor": "number",
+      "default": 25,
+      "prefill": 25,
+      "minimum": 1,
+      "maximum": 500
+    }
+  }
+}
