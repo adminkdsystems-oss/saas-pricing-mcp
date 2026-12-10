@@ -44,3 +44,20 @@ Connect this Actor to Claude Desktop, Cursor, or OpenAI Agents via `https://mcp.
 
 ---
 *Disclaimer: This Actor is an independent public-data integration tool and is not affiliated with, endorsed by, or sponsored by any software vendor whose public pages are queried.*
+
+## More Live MCP Data Tools by KD Systems
+All tools below are **100% Green-Zone public data**, **MCP-ready (`LIMITED_PERMISSIONS`)**, and run at **256 MB RAM**:
+
+| Tool | Apify Store | Price / 1,000 |
+| :--- | :--- | :--- |
+| Public Government Grants Feed | [apify.com/kdsystems/gov-grants-mcp](https://apify.com/kdsystems/gov-grants-mcp) | $1.50 |
+| SaaS Pricing & Changelog Tracker | [apify.com/kdsystems/saas-pricing-mcp](https://apify.com/kdsystems/saas-pricing-mcp) | $2.00 |
+| SEC EDGAR Company Filings | [apify.com/kdsystems/sec-edgar-mcp](https://apify.com/kdsystems/sec-edgar-mcp) | $2.00 |
+| Federal Register Regulatory Alerts | [apify.com/kdsystems/federal-register-mcp](https://apify.com/kdsystems/federal-register-mcp) | $2.00 |
+| ClinicalTrials.gov Medical Trials | [apify.com/kdsystems/clinical-trials-mcp](https://apify.com/kdsystems/clinical-trials-mcp) | $2.00 |
+| Global KYB & GLEIF LEI Screener | [apify.com/kdsystems/kyb-lei-screener-mcp](https://apify.com/kdsystems/kyb-lei-screener-mcp) | $3.50 |
+| openFDA 510(k) & Recalls | [apify.com/kdsystems/openfda-regulatory-mcp](https://apify.com/kdsystems/openfda-regulatory-mcp) | $3.00 |
+| USAspending Federal Contracts | [apify.com/kdsystems/usaspending-awards-mcp](https://apify.com/kdsystems/usaspending-awards-mcp) | $2.50 |
+| Remote & Tech Jobs Feed | [apify.com/kdsystems/remote-jobs-mcp](https://apify.com/kdsystems/remote-jobs-mcp) | $1.20 |
+| Global Real-Time News Feed | [apify.com/kdsystems/global-news-mcp](https://apify.com/kdsystems/global-news-mcp) | $0.90 |
+| Fast Website-to-LLM Markdown | [apify.com/kdsystems/web-to-markdown-mcp](https://apify.com/kdsystems/web-to-markdown-mcp) | $1.20 |
